@@ -6,6 +6,24 @@ Solve Google reCAPTCHA less than 5 seconds! 🚀
 
 This is a Python script to solve Google reCAPTCHA using the DrissionPage library. *~~Selenium implementation will be added soon.~~*
 
+## Sponsors
+
+### FlewIP
+
+<a href="https://flewip.com/?utm_source=sarperavci&utm_medium=referral&utm_campaign=sarperavci"><img src="https://github.com/sarperavci/GoogleRecaptchaBypass/releases/download/sponsor-assets/flewip-banner.png" /></a>
+
+[FlewIP](https://flewip.com/?utm_source=sarperavci&utm_medium=referral&utm_campaign=sarperavci) provides fast, reliable proxies for web scraping across 190+ countries. Stable connections, affordable prices, seamless data collection.
+
+Scrape more. Spend less.
+
+- 💰 Residential Proxies from $0.18/GB
+- 🌐 Static ISP Proxies at $5/IP/month
+- 🔄 Automatic IP Rotation & Sticky Sessions
+- ⚡ Stable, High-Speed Connections
+- 🎁 Free Trial Available
+
+[Power your web scraping with FlewIP →](https://flewip.com/?utm_source=sarperavci&utm_medium=referral&utm_campaign=sarperavci)
+
 ## Recent Updates
 
 Good news! Selenium implementation is added. Thanks to [@obaskly](https://github.com/obaskly) for the contribution. Check out the [selenium branch](https://github.com/sarperavci/GoogleRecaptchaBypass/tree/selenium) for more details.
